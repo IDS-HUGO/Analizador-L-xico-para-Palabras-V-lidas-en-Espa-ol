@@ -1,0 +1,6 @@
+public enum TokenType {
+    PALABRA_VALIDA_ESPANOL,
+    PUNTUACION,
+    DIGITO,
+    ERROR_ORTOGRAFICO
+}
